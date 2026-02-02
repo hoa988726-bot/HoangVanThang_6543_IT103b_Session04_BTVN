@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n = +prompt("Nhập sô nguyên: ");
+        
+        if(n === 0){
+            console.log("Số [n] là số chẵn");
+        } else {
+             console.log("Số [n] là số lẻ");
+        }
+        
+        if (n > 0){
+            console.log(" n là số dương");
+        } else if (n < 0){
+            console.log("n là số âm");
+        } else{
+            console.log("n bằng 0");
+        }
+       
+        if(n > 0){
+            for(let i = 1; i <= n; i++){
+                console.log("cac so tu  1 den n" + i);
+
+                if(n <= 0){
+                    console.log("Giá trị n không hợp lệ để tạo dãy số");
+                } else{
+                    console.log("không thỏa mãn");
+                }
+            }
+        }
+    </script>
+</body>
+</html>
